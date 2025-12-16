@@ -1,0 +1,115 @@
+[2025-12-13 08:15:35] Starting Homebrew update...
+[2025-12-13 08:15:35] Updating Homebrew...
+==> Updating Homebrew...
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+flecs: Fast entity component system for C & C++
+ty: Extremely fast Python type checker, written in Rust
+wuchale: Protobuf-like i18n from plain code
+==> New Casks
+copilot-cli@prerelease: Brings the power of Copilot coding agent directly to your terminal
+==> Outdated Formulae
+awscli
+gemini-cli
+ollama
+readline
+terragrunt
+
+You have 5 outdated formulae installed.
+You can upgrade them with brew upgrade
+or list them with brew outdated.
+[2025-12-13 08:15:39] Upgrading formulae...
+==> Upgrading 5 outdated packages:
+terragrunt 0.94.0 -> 0.95.1
+readline 8.3.1 -> 8.3.3
+awscli 2.32.14 -> 2.32.16
+gemini-cli 0.20.0 -> 0.20.2
+ollama 0.13.2 -> 0.13.3
+==> Fetching downloads for: readline, terragrunt, awscli, gemini-cli and ollama
+✔︎ Bottle readline (8.3.3)
+✔︎ Bottle ollama (0.13.3)
+✔︎ Bottle awscli (2.32.16)
+✔︎ Bottle terragrunt (0.95.1)
+✔︎ Bottle gemini-cli (0.20.2)
+==> Upgrading readline
+  8.3.1 -> 8.3.3 
+==> Pouring readline--8.3.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/readline/8.3.3: 56 files, 2.7MB
+==> Running `brew cleanup readline`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /opt/homebrew/Cellar/readline/8.3.1... (56 files, 2.7MB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/readline_bottle_manifest--8.3.1... (12.3KB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/readline--8.3.1... (757.7KB)
+==> Upgrading terragrunt
+  0.94.0 -> 0.95.1 
+==> Pouring terragrunt--0.95.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/terragrunt/0.95.1: 6 files, 75.4MB
+==> Running `brew cleanup terragrunt`...
+Removing: /opt/homebrew/Cellar/terragrunt/0.94.0... (6 files, 73.1MB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/terragrunt_bottle_manifest--0.94.0... (7.4KB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/terragrunt--0.94.0... (22.1MB)
+==> Upgrading awscli
+  2.32.14 -> 2.32.16 
+==> Pouring awscli--2.32.16.arm64_tahoe.bottle.tar.gz
+==> Caveats
+The "examples" directory has been installed to:
+  /opt/homebrew/share/awscli/examples
+==> Summary
+🍺  /opt/homebrew/Cellar/awscli/2.32.16: 14,313 files, 147.8MB
+==> Running `brew cleanup awscli`...
+Removing: /opt/homebrew/Cellar/awscli/2.32.14... (14,313 files, 147.8MB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/awscli_bottle_manifest--2.32.14... (19.4KB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/awscli--2.32.14... (22.0MB)
+==> Upgrading gemini-cli
+  0.20.0 -> 0.20.2 
+==> Pouring gemini-cli--0.20.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gemini-cli/0.20.2: 44,167 files, 319.5MB
+==> Running `brew cleanup gemini-cli`...
+Removing: /opt/homebrew/Cellar/gemini-cli/0.20.0... (44,150 files, 316.6MB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/gemini-cli_bottle_manifest--0.20.0... (55.7KB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/gemini-cli--0.20.0... (47.4MB)
+==> Upgrading ollama
+  0.13.2 -> 0.13.3 
+==> Pouring ollama--0.13.3.arm64_tahoe.bottle.tar.gz
+==> Caveats
+To restart ollama after an upgrade:
+  brew services restart ollama
+Or, if you don't want/need a background service you can just run:
+  OLLAMA_FLASH_ATTENTION="1" OLLAMA_KV_CACHE_TYPE="q8_0" /opt/homebrew/opt/ollama/bin/ollama serve
+==> Summary
+🍺  /opt/homebrew/Cellar/ollama/0.13.3: 8 files, 29.9MB
+==> Running `brew cleanup ollama`...
+Removing: /opt/homebrew/Cellar/ollama/0.13.2... (8 files, 29.7MB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/ollama_bottle_manifest--0.13.2... (7.7KB)
+Removing: /Users/nulldivision/Library/Caches/Homebrew/ollama--0.13.2... (10.7MB)
+==> Caveats
+zsh completions and functions have been installed to:
+  /opt/homebrew/share/zsh/site-functions
+==> awscli
+The "examples" directory has been installed to:
+  /opt/homebrew/share/awscli/examples
+==> ollama
+To restart ollama after an upgrade:
+  brew services restart ollama
+Or, if you don't want/need a background service you can just run:
+  OLLAMA_FLASH_ATTENTION="1" OLLAMA_KV_CACHE_TYPE="q8_0" /opt/homebrew/opt/ollama/bin/ollama serve
+[2025-12-13 08:16:02] Upgrading casks...
+==> Fetching downloads for: zed
+✔︎ Cask zed (0.216.1)
+==> Upgrading 1 outdated package:
+zed 0.216.0 -> 0.216.1
+==> Upgrading zed
+==> Backing App 'Zed.app' up to '/opt/homebrew/Caskroom/zed/0.216.0/Zed.app'
+==> Removing App '/Applications/Zed.app'
+==> Unlinking Binary '/opt/homebrew/bin/zed'
+==> Moving App 'Zed.app' to '/Applications/Zed.app'
+==> Linking Binary 'cli' to '/opt/homebrew/bin/zed'
+==> Purging files for version 0.216.0 of Cask zed
+🍺  zed was successfully upgraded!
+[2025-12-13 08:16:20] Cleaning up...
+Removing: /Users/nulldivision/Library/Caches/Homebrew/bootsnap/e480d26faefcc0649aee4a1b4bb5df1bf6ea887486b0f1485789bf3d26f5e27a... (654 files, 5.6MB)
+Pruned 0 symbolic links and 1 directories from /opt/homebrew
+Removing: /opt/homebrew/Library/Homebrew/vendor/portable-ruby/3.4.5... (1,579 files, 35.4MB)
+==> This operation has freed approximately 41MB of disk space.
+[2025-12-13 08:16:22] Update complete.
