@@ -7,15 +7,30 @@ LOG_FILE="$HOME/Library/Logs/brew-update.log"
 log() {
     echo "[$(date '+%Y-%m-%d %H:%M:%S')] $1" | tee -a "$LOG_FILE"
 }
+# Function to sign Homebrew's portable-ruby binaries to prevent macOS firewall prompts
+sign_portable_ruby() {
+    local brew_repo
+    brew_repo=$(brew --repository 2>/dev/null)
+    if [ -n "$brew_repo" ] && [ -d "$brew_repo/Library/Homebrew/vendor/portable-ruby" ]; then
+        log "Signing portable-ruby binary/binaries..."
+        find "$brew_repo/Library/Homebrew/vendor/portable-ruby" -name ruby -type f -exec codesign -f -s - {} \; >> "$LOG_FILE" 2>&1
+    fi
+}
 
 log "Starting Homebrew update..."
 
 # Set the correct PATH for Homebrew binaries
 export PATH="/opt/homebrew/bin:$PATH" 
 
+# Sign existing portable-ruby binaries before updating
+sign_portable_ruby
+
 # Update Homebrew formulae and casks
 log "Updating Homebrew..."
 brew update >> "$LOG_FILE" 2>&1
+
+# Sign newly downloaded portable-ruby binaries after updating
+sign_portable_ruby
 
 # Create a temporary file to capture output for parsing
 TEMP_LOG=$(mktemp)
